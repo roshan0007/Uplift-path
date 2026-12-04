@@ -11,7 +11,7 @@ import { Cta25 } from "@/components/sections/for-individual-page/cta-25";
 // "%s | Uplift Path" template would otherwise append it twice.
 export const metadata: Metadata = {
   alternates: {
-    canonical: "/peer-coaching",
+    canonical: "/coaching",
   },
   title: {
     absolute: "Telehealth Coaching for Adults in Ohio | Uplift Path",
