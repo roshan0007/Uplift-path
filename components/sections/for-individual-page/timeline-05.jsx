@@ -84,7 +84,7 @@ const STEPS = [
   },
   {
     title: "Scheduling",
-    body: "You pick the time. Choose your session from the openings our Peer Coaches have — by phone or by video, from anywhere in Ohio.",
+    body: "You pick the time. Choose your session from the openings our Uplift Coaches have — by phone or by video, from anywhere in Ohio.",
   },
   {
     title: "Consent",

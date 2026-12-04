@@ -123,12 +123,12 @@ function ApplicationDialogContent() {
     >
       <IntakeShell
         step="application"
-        title="Find The Right Peer Coach For You"
-        intro="The details you share below are confidential and help our team make a thoughtful match with a Peer Coach who best fits your unique goals and needs."
+        title="Find The Right Uplift Coach For You"
+        intro="The details you share below are confidential and help our team make a thoughtful match with an Uplift Coach who best fits your unique goals and needs."
         TitleWrapper={DialogTitleSlot}
         IntroWrapper={DialogDescriptionSlot}
       >
-        {/* Zoho form: "Find the Right Peer Coach for You". Its post-submit
+        {/* Zoho form: "Find the Right Uplift Coach for You". Its post-submit
             redirect has to be set to /cmps inside Zoho — that redirect is the
             only handoff from step 1 to step 2. */}
         <ZohoFormSlot form="application" />

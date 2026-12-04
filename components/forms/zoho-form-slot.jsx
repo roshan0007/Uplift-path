@@ -66,7 +66,7 @@ import React from "react";
  */
 export const ZOHO_FORMS = {
   application: {
-    title: "Find the Right Peer Coach for You",
+    title: "Find the Right Uplift Coach for You",
     src: "https://forms.zohopublic.com/upliftpathinc/form/UPPersonalDataSubmit/formperma/l22DiBYbUh7nw9hOoEPvFYx2znqdzsvp9z7Cp_MEKAg",
     height: "36rem", // measured 501px
   },
@@ -293,6 +293,21 @@ export function ZohoFormSlot({ form, className = undefined }) {
             expanded ? "min-h-0 w-full flex-1" : "size-full",
           )}
         />
+      )}
+      {/* The enlarged form covers the whole screen, footer included, so the
+          help line travels with it (team call, 2026-12-04). */}
+      {expanded && (
+        <p className="shrink-0 border-t-2 border-scheme-border px-4 py-3 text-small">
+          Need help? Call us on{" "}
+          <a href="tel:+15132994553" className="underline">
+            (513) 299-4553
+          </a>
+          . For life-threatening emergencies, dial{" "}
+          <a href="tel:911" className="font-semibold underline">
+            9-1-1
+          </a>
+          .
+        </p>
       )}
       {!config && <UnknownForm form={form} />}
     </div>

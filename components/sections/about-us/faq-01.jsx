@@ -95,7 +95,7 @@ export function Faq1() {
             <AccordionContent className="md:pb-6">
               Our clients include Founders, entrepreneurs, business owners, and
               executives from any industry seeking strategic guidance and
-              mentorship for sustainable growth.
+              coaching for sustainable growth.
             </AccordionContent>
           </AccordionItem>
           <AccordionItem value="item-3">

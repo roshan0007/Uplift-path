@@ -14,10 +14,10 @@ export const metadata: Metadata = {
     canonical: "/peer-coaching",
   },
   title: {
-    absolute: "Telehealth Peer Support for Adults in Ohio | Uplift Path",
+    absolute: "Telehealth Coaching for Adults in Ohio | Uplift Path",
   },
   description:
-    "Peer support and connections to community resources for adults across Ohio. Meet your Uplift Peer Coach by phone or video, on a schedule that fits around your life.",
+    "Coaching support and connections to community resources for adults across Ohio. Meet your Uplift Coach by phone or video, on a schedule that fits around your life.",
 };
 
 export default function Page() {

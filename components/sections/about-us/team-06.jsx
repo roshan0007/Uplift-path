@@ -16,7 +16,7 @@ const MEMBERS = [
     role: "Chief Compliance Officer",
     linkedin: "https://www.linkedin.com/in/juliadgilliam/",
     image: "/images/about-us-award-logos-list-section-0.jpg",
-    bio: "Julia is a trauma-informed social worker with 9 years of experience in addiction recovery and mental health services. She specializes in mentoring professionals, managing recovery programs, and creating supportive environments for diverse clients, including survivors of human trafficking and K-8 students. Julia is committed to fostering resilience and positive change in every community served.",
+    bio: "Julia is a trauma-informed social worker with 9 years of experience in addiction recovery and mental health services. She specializes in guiding professionals, managing recovery programs, and creating supportive environments for diverse clients, including survivors of human trafficking and K-8 students. Julia is committed to fostering resilience and positive change in every community served.",
   },
   {
     name: "Devyani Balladin",

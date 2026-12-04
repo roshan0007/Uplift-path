@@ -22,7 +22,7 @@ const AUDIENCES = [
   },
   {
     title: "For Individuals",
-    description: "Peer coaching and connections to community resources.",
+    description: "Coaching and connections to community resources.",
     href: "/peer-coaching",
     image: "/images/home-audience-for-individual.png",
     alt: "An illustration of two people reaching through their screens to embrace",

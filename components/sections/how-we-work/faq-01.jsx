@@ -65,7 +65,7 @@ export function Faq1() {
             </AccordionTrigger>
             <AccordionContent className="md:pb-6">
               We prioritize continuous learning and skill development through
-              mentorship, project variety, and open feedback, ensuring our
+              coaching, project variety, and open feedback, ensuring our
               consultants and clients are always growing.
             </AccordionContent>
           </AccordionItem>

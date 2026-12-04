@@ -32,15 +32,15 @@ import React from "react";
 const FAQS = [
   {
     q: "Do you work with individuals, or only organizations?",
-    a: "Both. Uplift Path has two sides: consulting and advisory for organizations, and one-to-one peer coaching for individuals. Same team, same values, same standard. The two cards at the top of this page point you to the right one.",
+    a: "Both. Uplift Path has two sides: consulting and advisory for organizations, and one-to-one coaching for individuals. Same team, same values, same standard. The two cards at the top of this page point you to the right one.",
   },
   {
     q: "What happens on a discovery call?",
     a: "One conversation, about 30 minutes, at no cost and with no obligation. We ask about your goals, what is already working, and what is in the way. If we are a good fit you will leave with a proposed next step. If we are not, we will say so and point you somewhere better.",
   },
   {
-    q: "Is peer coaching the same as therapy?",
-    a: "No. Peer coaching is support from someone with lived experience — practical help navigating a difficult stretch, setting goals, and finding resources. It can complement therapeutic services; it is not a substitute for clinical treatment. If you need clinical care we will help you find it. If you are in crisis, call or text 988.",
+    q: "Is coaching the same as therapy?",
+    a: "No. Coaching is support from someone with lived experience — practical help navigating a difficult stretch, setting goals, and finding resources. It can complement therapeutic services; it is not a substitute for clinical treatment. If you need clinical care we will help you find it. If you are in crisis, call or text 988.",
   },
   {
     q: "What does your CARF accreditation mean for me?",

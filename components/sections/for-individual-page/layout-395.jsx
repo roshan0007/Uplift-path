@@ -62,7 +62,7 @@ import React, { useEffect, useRef } from "react";
 const ITEMS = [
   {
     icon: "groups",
-    title: "Peer Coaching Support",
+    title: "Coaching Support",
     body: [
       "Guidance from someone who has walked a similar path.",
       "Support building the skills to navigate life with greater resilience.",

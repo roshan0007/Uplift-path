@@ -262,25 +262,18 @@ export function Footer4() {
                     (513) 299-4553
                   </a>
                 </li>
-                {/* Linked to Google Maps, alongside the map on /contact-us.
-                    An address in a "Get in touch" list is an action, and the
-                    action people take with one is look it up — QA raised it
-                    reading as inert text next to two live controls. Opens in a
-                    new tab because it leaves the site; `address` so the
-                    semantics match what it is. */}
+                {/* Plain text, deliberately not a Google Maps link. Uplift Path
+                    does not see clients face to face, so the address is a
+                    mailing and registration detail only, and a directions link
+                    invited a visit that cannot happen. The map was removed
+                    from /contact-us for the same reason (team call,
+                    2026-12-04); this was the last place one survived. */}
                 <li>
-                  <a
-                    href="https://www.google.com/maps/search/?api=1&query=20+E+Broad+St+Suite+225+Columbus+OH+43215"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="transition-opacity duration-200 ease-in-out hover:opacity-70"
-                  >
-                    <address className="not-italic">
-                      20 E Broad St, Suite 225
-                      <br />
-                      Columbus, OH 43215
-                    </address>
-                  </a>
+                  <address className="not-italic">
+                    20 E Broad St, Suite 225
+                    <br />
+                    Columbus, OH 43215
+                  </address>
                 </li>
               </ul>
               <a
