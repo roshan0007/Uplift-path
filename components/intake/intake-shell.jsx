@@ -134,6 +134,21 @@ export function IntakeShell({
             </a>
             .
           </p>
+          {/* The crisis line, repeated here because the Application step is a
+              full-screen pop-up that covers the footer where it normally
+              lives, and the team asked for it in pop-ups too (call,
+              2026-12-04). Same wording and numbers as the footer. */}
+          <p className="mt-2 text-small text-scheme-text/60">
+            For life-threatening emergencies, dial{" "}
+            <a href="tel:911" className="font-semibold underline">
+              9-1-1
+            </a>
+            . For emotional support, dial{" "}
+            <a href="tel:988" className="font-semibold underline">
+              9-8-8
+            </a>{" "}
+            24/7.
+          </p>
         </div>
         {/* The row's `minmax(0,1fr)` lets this shrink to whatever height is
             left over; `min-h-96` is the floor underneath that. A 24rem frame is

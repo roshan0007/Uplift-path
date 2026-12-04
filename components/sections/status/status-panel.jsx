@@ -40,8 +40,13 @@ import React from "react";
  *
  * No `"use client"`: nothing here is interactive, and `app/not-found.tsx`
  * renders it from a server component.
+ *
+ * `help` is an optional small line under the buttons (the thank-you page uses it
+ * for the intake phone number and the 911 line).
+ *
+ * @param {{ eyebrow: React.ReactNode, title: React.ReactNode, children: React.ReactNode, actions: { label: string, href: string, variant?: string }[], art?: string, help?: React.ReactNode }} props
  */
-export function StatusPanel({ eyebrow, title, children, actions, art }) {
+export function StatusPanel({ eyebrow, title, children, actions, art, help }) {
   return (
     <section className="relative flex min-h-[60vh] items-center overflow-hidden px-[5%] py-16 md:py-24 lg:py-28 scheme-light hero-fade badge-alt">
       {art === "thank-you" && (
@@ -82,6 +87,7 @@ export function StatusPanel({ eyebrow, title, children, actions, art }) {
             </Button>
           ))}
         </div>
+        {help && <div className="mt-6 text-small text-scheme-text/60">{help}</div>}
       </div>
     </section>
   );

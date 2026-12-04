@@ -16,7 +16,7 @@ export default function Page() {
   return (
     <IntakePage
       step="eligibility"
-      title="Check Your Eligibility For Peer Coaching"
+      title="Check Your Eligibility For Uplift Coaching"
       intro="Personalized Supportive Services are available to Ohio adults 18 and over with active Ohio Medicaid. The questions below confirm those basics, so we can tell you plainly where you stand before going any further."
     >
       {/* Zoho form: "CMPS". Its post-submit redirect has to be set to /booking

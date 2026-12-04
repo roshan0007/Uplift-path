@@ -29,7 +29,7 @@ const PHONE_DISPLAY = "(513) 299-4553";
 const PHONE_HREF = "tel:+15132994553";
 
 /** Where someone without a usable link is pointed to start over. */
-const START_HREF = "/peer-coaching";
+const START_HREF = "/coaching";
 
 /**
  * Looks the booking up once the case id has been read from the URL.

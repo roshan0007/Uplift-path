@@ -26,6 +26,19 @@ export default function Page() {
       eyebrow="Thank You"
       title="Your Submission Is Complete"
       actions={[{ label: "Return to Home Page", href: "/" }]}
+      help={
+        <p>
+          Need help or something did not go through? Call our intake team on{" "}
+          <a href="tel:+15132994553" className="underline">
+            (513) 299-4553
+          </a>
+          . For life-threatening emergencies, dial{" "}
+          <a href="tel:911" className="font-semibold underline">
+            9-1-1
+          </a>
+          .
+        </p>
+      }
     >
       We have received your details. A member of our team will read them and
       be in touch soon with a next step.

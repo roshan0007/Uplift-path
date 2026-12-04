@@ -72,7 +72,7 @@ export function Faq1() {
               What learning and development opportunities are available?
             </AccordionTrigger>
             <AccordionContent className="md:pb-6">
-              Team members have access to ongoing training, mentoring, and
+              Team members have access to ongoing training, coaching, and
               curated resources that build skills in consulting, provider
               operations, compliance frameworks, and business systems.
             </AccordionContent>

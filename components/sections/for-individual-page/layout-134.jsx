@@ -99,7 +99,7 @@ export function Layout134() {
           {/* Emphases are the frame's: "Get no-cost" Bold, "Available for
               adults 18+" SemiBold. */}
           <strong className="font-[700]">Get no-cost</strong> Personalized
-          Supportive Services from a dedicated Uplift Peer Coach to help you
+          Supportive Services from a dedicated Uplift Coach to help you
           move toward your goals.{" "}
           <strong className="font-semibold">Available for adults 18+</strong>{" "}
           with active Ohio Medicaid.

@@ -62,7 +62,7 @@ import React, { useEffect, useRef } from "react";
 const ITEMS = [
   {
     icon: "groups",
-    title: "Peer Coaching Support",
+    title: "Coaching Support",
     body: [
       "Guidance from someone who has walked a similar path.",
       "Support building the skills to navigate life with greater resilience.",
@@ -101,7 +101,7 @@ export function Layout395() {
 
   return (
     // `scheme-mint`, not `scheme-1`.
-    // /peer-coaching ran six consecutive white sections. This one and faq-01
+    // /coaching ran six consecutive white sections. This one and faq-01
     // break it into white white MINT white MINT white.
     // This brand has exactly two depth cues -- a scheme change and the button
     // ledge -- so the remedy for a same-background run is the scheme, never a
