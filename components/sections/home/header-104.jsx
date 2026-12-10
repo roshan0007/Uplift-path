@@ -93,11 +93,17 @@ export function Header104() {
             two-line composition with a little slack. */}
         {/* `max-w-md` below lg (2026-09-29): at 991px `max-w-lg` ran this
             centred paragraph to ~97 characters a line. */}
+        {/* "Serving all of Ohio" was asked for by the client (email,
+            2026-12-07), in place of "Based in Columbus, Ohio." It is worded
+            "Serving all of Ohio from Columbus." rather than "Based in
+            Columbus, serving all of Ohio." because the second line has to fit
+            the 856px measure above: this wording sets at 832px, the other at
+            875px, which broke the paragraph onto three lines at lg. */}
         <p className="mx-auto max-w-md text-medium lg:max-w-[53.5rem] lg:text-[1.375rem] lg:leading-[1.21]">
           Uplift Path helps individuals find whole-person support and helps
           organizations build stronger programs.{" "}
-          <strong className="font-semibold">CARF Accredited.</strong> Based in
-          Columbus, Ohio.
+          <strong className="font-semibold">CARF Accredited.</strong> Serving
+          all of Ohio from Columbus.
         </p>
 
         {/* Above the cards, not below. The Figma puts it underneath, where it
