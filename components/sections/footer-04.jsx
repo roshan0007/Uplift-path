@@ -336,10 +336,25 @@ export function Footer4() {
                 on a phone can call in one tap.
 
                 The DOM order here (legal, notice, copyright, credit) is also
-                the phone order, which is why the <ul> now comes first. */}
+                the phone order, which is why the <ul> now comes first.
+
+                Asked to stand out (client email, 2026-12-07: "a larger font
+                and different color"), so it is set apart from the band rather
+                than written in it: a white panel carrying `scheme-light`, which
+                turns the text the dark neutral, at `text-medium` (16/18px)
+                instead of the band's 14px. The brand has no red or amber to
+                reach for, and white is the one fill that contrasts with both
+                the jade and the white text around it. Dark on white is also
+                the only text in this band that passes WCAG AA - see the
+                contrast note at the top of this file. No border: the fill
+                already separates it, and this is a notice, not a card.
+
+                `max-w-lg` is 48rem in this theme, which resets the container
+                scale; the `max-w-2xl` this used to carry does not exist here
+                and never applied. */}
             <p
               role="note"
-              className="max-w-2xl lg:col-span-3 lg:row-start-2 lg:justify-self-center"
+              className="scheme-light max-w-lg rounded-card px-5 py-4 text-medium md:px-6 lg:col-span-3 lg:row-start-2 lg:justify-self-center"
             >
               For life-threatening emergencies, dial{" "}
               <a href="tel:911" className="font-semibold underline">
