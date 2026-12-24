@@ -287,24 +287,11 @@ export function Footer4() {
               </a>
             </div>
           </div>
-          {/* Full width of the container now. The Figma runs this rule at
-              454px, centred under a centred nav; with the columns left-aligned
-              and spread, a short centred rule floats with nothing to align to.
-              Full width is what separates the two bands. */}
+          {/* The lower half reads top to bottom on the same left edge as the
+              link columns: legal links, crisis notice, scope disclosure, then
+              a last rule with copyright and credit. */}
           <div className="mt-10 h-px w-full bg-scheme-border/40" />
-          {/* Three groups from lg up: legal links left, copyright centred,
-              illustration credit right. `1fr auto 1fr` keeps the copyright on
-              the true centre line however wide the two outer groups are. Below
-              lg the three stack centred — at md the row doesn't fit on one
-              line. The copyright is a sibling of the <ul> rather than its
-              first <li> because it is not one of the legal links.
-
-              (The export originally put a bare <p> and four bare <a> elements
-              directly inside the <ul>, which is invalid HTML: the browser's
-              parser rebuilt it, the server markup and client tree disagreed,
-              and React threw a hydration error on every route because this is
-              site chrome. Hence the <li> wrappers.) */}
-          <div className="flex flex-col items-center gap-y-4 pt-5 text-center text-small md:pt-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-x-8 lg:gap-y-6">
+          <div className="pt-6 text-small">
             {/* The legal row is a wrapping line of its own, above the copyright
                 and credit, because it now carries nine links rather than four.
                 Every one of them is a separate, required notice (Oct 2026), so
@@ -313,7 +300,7 @@ export function Footer4() {
                 Health Data notice must be reachable from every page that
                 collects personal information, and the Nondiscrimination
                 notice must be reachable from the homepage. */}
-            <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 lg:col-span-3 lg:row-start-1">
+            <ul className="flex flex-wrap items-center gap-x-6 gap-y-3">
               {LEGAL_LINKS.map((l) => (
                 <li key={l.href}>
                   <a href={l.href} className="underline">
@@ -349,12 +336,10 @@ export function Footer4() {
                 contrast note at the top of this file. No border: the fill
                 already separates it, and this is a notice, not a card.
 
-                `max-w-lg` is 48rem in this theme, which resets the container
-                scale; the `max-w-2xl` this used to carry does not exist here
-                and never applied. */}
+                Full width, so it lines up with the columns above it. */}
             <p
               role="note"
-              className="scheme-light max-w-lg rounded-card px-5 py-4 text-medium md:px-6 lg:col-span-3 lg:row-start-2 lg:justify-self-center"
+              className="scheme-light mt-8 rounded-card px-5 py-4 text-regular text-balance md:px-6 lg:text-center"
             >
               For life-threatening emergencies, dial{" "}
               <a href="tel:911" className="font-semibold underline">
@@ -370,29 +355,33 @@ export function Footer4() {
             {/* Service and scope disclosure, the Chief Compliance Officer's
                 exact wording (email, 2026-12-23), brackets included. It is a
                 regulatory statement on every route: do not edit it without
-                their sign-off. It sits above the copyright line, which stays
-                last. */}
-            <p className="max-w-lg lg:col-span-3 lg:row-start-3 lg:justify-self-center">
-              <strong className="font-semibold">
-                Service &amp; Scope Disclosure:
-              </strong>{" "}
-              Uplift Path Inc. operates two separate divisions: (1) non-licensed
-              business, operations, systems, and marketing consulting for
-              organizations, and (2) individual support services [CPST services
-              pending Ohio Department of Behavioral Health certification;
-              non-clinical life coaching]. Uplift Path Inc. holds CARF
-              Accreditation in the following areas: Case Management/Services
-              Coordination with Peer Support: Psychosocial Rehabilitation;
-              Community Integration: Mental Health; Outpatient Treatment: Mental
-              Health; to provide person-centered behavioral health Coaching
-              services to Ohio Adults. Our consulting services are not
-              healthcare services and are not certified or regulated by the Ohio
-              Department of Behavioral Health.
-            </p>
+                their sign-off. From lg its heading takes the first of the four
+                nav columns and the text the other three. */}
+            <div className="mt-8 grid gap-y-2 lg:grid-cols-4 lg:gap-x-12">
+              <p className="font-semibold">Service &amp; Scope Disclosure</p>
+              <p className="max-w-lg lg:col-span-3 lg:max-w-none">
+                Uplift Path Inc. operates two separate divisions: (1)
+                non-licensed business, operations, systems, and marketing
+                consulting for organizations, and (2) individual support
+                services [CPST services pending Ohio Department of Behavioral
+                Health certification; non-clinical life coaching]. Uplift Path
+                Inc. holds CARF Accreditation in the following areas: Case
+                Management/Services Coordination with Peer Support:
+                Psychosocial Rehabilitation; Community Integration: Mental
+                Health; Outpatient Treatment: Mental Health; to provide
+                person-centered behavioral health Coaching services to Ohio
+                Adults. Our consulting services are not healthcare services and
+                are not certified or regulated by the Ohio Department of
+                Behavioral Health.
+              </p>
+            </div>
+          </div>
+          <div className="mt-8 h-px w-full bg-scheme-border/40" />
+          <div className="flex flex-col gap-y-3 pt-5 text-small lg:flex-row lg:justify-between lg:gap-x-8">
             {/* The brand name in the copyright line is the conventional
                 home link, and QA asked for it. Left-hand side from lg up,
                 opposite the credit, as the client asked (Oct 2026). */}
-            <p className="lg:col-start-1 lg:row-start-4 lg:justify-self-start lg:text-left">
+            <p>
               ©{" "}
               <a href="/" className="hover:underline">
                 2026 Uplift Path Inc.
@@ -405,7 +394,7 @@ export function Footer4() {
                 The footer is the placement their guidance allows when a credit
                 can't sit beside each image. Drop it only if every asset is
                 confirmed as a Premium download. */}
-            <p className="lg:col-start-3 lg:row-start-4 lg:justify-self-end lg:text-right">
+            <p>
               Illustrations by{" "}
               <a
                 href="https://www.magnific.com"

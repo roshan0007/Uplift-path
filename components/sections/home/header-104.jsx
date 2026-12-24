@@ -77,16 +77,24 @@ export function Header104() {
         {/* The Chief Compliance Officer's exact wording (email, 2026-12-23),
             which replaced the Figma's line for regulatory reasons. Do not
             shorten or rephrase it without their sign-off. The only change is
-            the full stop before "This". `max-w-md` below lg keeps the
-            centred measure readable. */}
-        <p className="mx-auto max-w-md text-medium lg:max-w-[53.5rem] lg:text-[1.375rem] lg:leading-[1.21]">
-          Uplift Path Inc. provides operational and marketing consulting for
-          growing organizations. Uplift Path Inc. holds CARF Accreditation to
-          provide person-centered behavioral health Coaching services to Ohio
-          Adults. This does not extend to Uplift Path Inc. business consulting
-          services, which is not CARF Accredited nor Ohio Certified Behavioral
-          Health consulting.
-        </p>
+            the full stop before "This".
+
+            Set as two levels, so five centred lines of one size do not bury the
+            headline: the first sentence is the pitch, the CARF scope sentences
+            follow as supporting text. Both stay in one block, in the order
+            written. */}
+        <div className="mx-auto max-w-md lg:max-w-[66rem]">
+          <p className="text-balance text-medium font-semibold lg:text-[1.375rem] lg:leading-[1.4]">
+            Uplift Path Inc. provides operational and marketing consulting for
+            growing organizations.
+          </p>
+          <p className="mt-3 text-balance text-regular">
+            Uplift Path Inc. holds CARF Accreditation to provide person-centered
+            behavioral health Coaching services to Ohio Adults. This does not
+            extend to Uplift Path Inc. business consulting services, which is
+            not CARF Accredited nor Ohio Certified Behavioral Health consulting.
+          </p>
+        </div>
 
         {/* Above the cards, not below. The Figma puts it underneath, where it
             reads as a caption on the pair the visitor has just looked at; asked
