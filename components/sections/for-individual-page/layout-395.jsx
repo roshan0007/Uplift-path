@@ -73,7 +73,7 @@ const ITEMS = [
     icon: "self_improvement",
     title: "Connections to Community Resources",
     body: [
-      "Mental health therapy & counseling.",
+      "Referrals to nearby mental health therapy & counseling resources.",
       "Local resource mapping to help meet basic needs.",
     ],
   },

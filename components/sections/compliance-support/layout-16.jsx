@@ -88,7 +88,7 @@ export function Layout16() {
             </h2>
             <p className="text-medium md:mb-6">
               <span className="block font-semibold">&quot;We are brand new.&quot;</span>
-              Licensure requirements, foundational policies, and payer enrolment
+              Licensure requirements, foundational policies, and payer enrollment
               readiness — built correctly from the start, which is far cheaper
               than retrofitting later.
             </p>

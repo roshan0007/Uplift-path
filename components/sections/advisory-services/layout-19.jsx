@@ -34,7 +34,7 @@ export function Layout19() {
               The Problem We Solve
             </h2>
             <p className="mb-5 text-medium md:mb-6">
-              You know where you want the organisation to go. What you do not
+              You know where you want the organization to go. What you do not
               have is the time to design the route, the structure to support it,
               or an honest read on what is holding you back.
             </p>
@@ -73,11 +73,11 @@ export function Layout19() {
               <p>Nonprofits balancing mission, funding and capacity</p>
             </li>
             <li className="my-1 self-start pl-2">
-              <p>Educational institutions developing new programmes</p>
+              <p>Educational institutions developing new programs</p>
             </li>
             <li className="my-1 self-start pl-2">
               <p>
-                Established organisations preparing to scale into new sites,
+                Established organizations preparing to scale into new sites,
                 counties or states
               </p>
             </li>

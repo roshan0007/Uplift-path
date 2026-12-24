@@ -83,7 +83,7 @@ export function Layout134() {
         </h1>
         <p className="text-medium">
           We hold the CARF Gold Seal ourselves. We have been through this as an
-          organisation, not only advised on it.
+          organization, not only advised on it.
         </p>
         <div className="mt-6 flex items-center justify-center gap-x-4 md:mt-8">
           <Button asChild title="Book a Discovery Call" variant="secondary">

@@ -47,7 +47,7 @@ const BLOCKS = [
     ordered: false,
     items: [
       "A written Pathway Plan with sequenced priorities and named owners",
-      "Organisational structure recommendations and role definitions",
+      "Organizational structure recommendations and role definitions",
       "A standard operating procedure set for your core workflows",
       "A 90-day execution roadmap",
       "A KPI framework — what you measure, how often, and who reports it",
