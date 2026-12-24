@@ -68,7 +68,7 @@ export function Faq1() {
               We are small. Is this worth it?
             </AccordionTrigger>
             <AccordionContent className="md:pb-6">
-              Small organisations benefit most, having the least spare capacity
+              Small organizations benefit most, having the least spare capacity
               to chase resources themselves.
             </AccordionContent>
           </AccordionItem>

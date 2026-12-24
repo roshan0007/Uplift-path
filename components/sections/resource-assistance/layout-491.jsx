@@ -90,10 +90,10 @@ export function Layout491() {
           />
           <div className="md:col-start-1 md:row-start-2 md:self-start">
             <Resource
-              title="Payer Enrolment and Credentialing"
+              title="Payer Enrollment and Credentialing"
               youGet="a credentialing tracker with every renewal date."
             >
-              Medicaid enrolment, managed care contracting and provider
+              Medicaid enrollment, managed care contracting and provider
               credentialing, tracked so nothing lapses quietly.
             </Resource>
             <Resource

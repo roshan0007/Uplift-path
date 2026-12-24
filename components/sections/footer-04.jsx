@@ -367,10 +367,32 @@ export function Footer4() {
               </a>{" "}
               for trained crisis counselors 24/7.
             </p>
+            {/* Service and scope disclosure, the Chief Compliance Officer's
+                exact wording (email, 2026-12-23), brackets included. It is a
+                regulatory statement on every route: do not edit it without
+                their sign-off. It sits above the copyright line, which stays
+                last. */}
+            <p className="max-w-lg lg:col-span-3 lg:row-start-3 lg:justify-self-center">
+              <strong className="font-semibold">
+                Service &amp; Scope Disclosure:
+              </strong>{" "}
+              Uplift Path Inc. operates two separate divisions: (1) non-licensed
+              business, operations, systems, and marketing consulting for
+              organizations, and (2) individual support services [CPST services
+              pending Ohio Department of Behavioral Health certification;
+              non-clinical life coaching]. Uplift Path Inc. holds CARF
+              Accreditation in the following areas: Case Management/Services
+              Coordination with Peer Support: Psychosocial Rehabilitation;
+              Community Integration: Mental Health; Outpatient Treatment: Mental
+              Health; to provide person-centered behavioral health Coaching
+              services to Ohio Adults. Our consulting services are not
+              healthcare services and are not certified or regulated by the Ohio
+              Department of Behavioral Health.
+            </p>
             {/* The brand name in the copyright line is the conventional
                 home link, and QA asked for it. Left-hand side from lg up,
                 opposite the credit, as the client asked (Oct 2026). */}
-            <p className="lg:col-start-1 lg:row-start-3 lg:justify-self-start lg:text-left">
+            <p className="lg:col-start-1 lg:row-start-4 lg:justify-self-start lg:text-left">
               ©{" "}
               <a href="/" className="hover:underline">
                 2026 Uplift Path Inc.
@@ -383,7 +405,7 @@ export function Footer4() {
                 The footer is the placement their guidance allows when a credit
                 can't sit beside each image. Drop it only if every asset is
                 confirmed as a Premium download. */}
-            <p className="lg:col-start-3 lg:row-start-3 lg:justify-self-end lg:text-right">
+            <p className="lg:col-start-3 lg:row-start-4 lg:justify-self-end lg:text-right">
               Illustrations by{" "}
               <a
                 href="https://www.magnific.com"

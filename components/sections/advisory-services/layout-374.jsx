@@ -94,13 +94,14 @@ export function Layout374() {
             <div className="flex flex-col justify-center p-6 md:p-8">
               <p className="mb-2 text-small font-semibold">Clarity</p>
               <h3 className="mb-3 text-h3 font-bold md:mb-4">
-                Program Development
+                Program Design Analysis & Optimization
               </h3>
               <p>
-                Design and refine evidence-informed programmes that align with
-                your mission and your payer requirements — service definitions,
-                staffing model, documentation standards, and the outcome
-                measures you will be held to.
+                Design operational workflows to optimize evidence-informed
+                programs that align with your mission and your payer
+                requirements — service definitions, staffing model,
+                documentation standards, and the outcome measures you will be
+                held to.
               </p>
             </div>
             {/* `min-h-0` matters: this card spans two grid rows, so without it
@@ -108,7 +109,7 @@ export function Layout374() {
             <div className="min-h-0 flex-1">
               <img
                 src="/images/advisory-services-features-list-section-0.jpg"
-                alt="An advisory team working through a programme plan around a table"
+                alt="An advisory team working through a program plan around a table"
                 className="size-full min-h-40 object-cover"
               />
             </div>

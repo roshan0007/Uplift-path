@@ -74,36 +74,18 @@ export function Header104() {
             We <em className="font-heading-italic">Serve</em>
           </span>
         </h1>
-        {/* Now the Figma's own line, at its measured 22px/1.21 and 839px
-            measure. The previous pass had kept the old Relume sub-copy against
-            the Figma, on the grounds that this reads as a pitch and that the
-            CARF claim is already made properly by the TrustStrip below, where
-            the seal links to CARF's provider listing as proof. That call was
-            reversed deliberately for v3: the Figma is the source of truth for
-            this page. The duplication with the strip below is real and is the
-            design's choice - the strip is still what evidences the claim. */}
-        {/* The measure is 856px, not the Figma's 839px. That frame sets this
-            paragraph in Inter 22px, which is where the 839px comes from - but
-            the navbar in the same frame correctly specifies Lexend Deca, so
-            Inter here is an inconsistency in the design file rather than a v3
-            type change, and body copy is Lexend Deca by brand rule. Lexend
-            Deca is ~2.7% wider than Inter over this string and needs 846px to
-            keep the Figma's break after "organizations"; at 839px it wraps to
-            three lines and the whole hero shifts down. 856px holds the
-            two-line composition with a little slack. */}
-        {/* `max-w-md` below lg (2026-09-29): at 991px `max-w-lg` ran this
-            centred paragraph to ~97 characters a line. */}
-        {/* "Serving all of Ohio" was asked for by the client (email,
-            2026-12-07), in place of "Based in Columbus, Ohio." It is worded
-            "Serving all of Ohio from Columbus." rather than "Based in
-            Columbus, serving all of Ohio." because the second line has to fit
-            the 856px measure above: this wording sets at 832px, the other at
-            875px, which broke the paragraph onto three lines at lg. */}
+        {/* The Chief Compliance Officer's exact wording (email, 2026-12-23),
+            which replaced the Figma's line for regulatory reasons. Do not
+            shorten or rephrase it without their sign-off. The only change is
+            the full stop before "This". `max-w-md` below lg keeps the
+            centred measure readable. */}
         <p className="mx-auto max-w-md text-medium lg:max-w-[53.5rem] lg:text-[1.375rem] lg:leading-[1.21]">
-          Uplift Path helps individuals find whole-person support and helps
-          organizations build stronger programs.{" "}
-          <strong className="font-semibold">CARF Accredited.</strong> Serving
-          all of Ohio from Columbus.
+          Uplift Path Inc. provides operational and marketing consulting for
+          growing organizations. Uplift Path Inc. holds CARF Accreditation to
+          provide person-centered behavioral health Coaching services to Ohio
+          Adults. This does not extend to Uplift Path Inc. business consulting
+          services, which is not CARF Accredited nor Ohio Certified Behavioral
+          Health consulting.
         </p>
 
         {/* Above the cards, not below. The Figma puts it underneath, where it

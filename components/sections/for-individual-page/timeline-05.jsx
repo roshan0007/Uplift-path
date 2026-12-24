@@ -84,7 +84,7 @@ const STEPS = [
   },
   {
     title: "Scheduling",
-    body: "You pick the time. Choose your session from the openings our Uplift Coaches have — by phone or by video, from anywhere in Ohio.",
+    body: "You pick the time based on availability. Choose your session from the openings our Uplift Coaches have — by phone, by video from anywhere in Ohio or in-person at Columbus Office.",
   },
   {
     title: "Consent",
