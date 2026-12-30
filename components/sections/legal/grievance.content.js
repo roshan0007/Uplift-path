@@ -34,7 +34,7 @@ export const CONTENT = [
     type: "ul",
     items: [
       "Phone: (513) 299-4553",
-      "Email: grievances@upliftpathinc.com",
+      "Email: grievance@upliftpathinc.com",
       "Hours: Monday-Friday, 8:00 AM - 5:00 PM EST",
     ],
   },
