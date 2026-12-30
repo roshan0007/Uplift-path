@@ -73,9 +73,9 @@ These need her decision or someone else's action. None was changed unilaterally.
    account/embed key; it becomes a listed third-party technology) or the sentence
    changes. Same question for "keyboard navigation" — the site is natively
    keyboard-navigable, the widget is what adds the rest.
-3. **Grievance email.** The Grievance page (unchanged) says
-   `grievances@upliftpathinc.com`; the new Accessibility and Nondiscrimination
-   notices say `grievance@upliftpathinc.com`. Which is right, or do both exist?
+3. **Grievance email.** Resolved: confirmed by email that the address
+   is `grievance@upliftpathinc.com` (singular). The Grievance page now matches
+   the Accessibility and Nondiscrimination notices.
 4. **`advocate@upliftpathinc.com`** must exist and be monitored before the
    notices are true. The build spec says it did not.
 5. **Contact form.** (a) No 18+ statement (FM-8). (b) It carries an SMS
